@@ -7,4 +7,5 @@ class Wizard(Character):
         self.mana = mana
 
     def __str__(self):
-        return f"Wizard {self.name} has {self.hp} HP, a {self.ac} AC & {self.mana} mana."
+        return f"""Wizard {self.name} has {self.hp} HP, a {self.ac} AC & {self.mana} mana.
+        """
