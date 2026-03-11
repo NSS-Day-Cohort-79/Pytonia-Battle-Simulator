@@ -1,14 +1,34 @@
+import random
 from .wizard import Wizard
 
 
 class Embermancer(Wizard):
-    def __init__(self, name, hp, ac, mana, embers):
-        super().__init__(name, hp, ac, mana)
+    def __init__(self, name):
+        super().__init__(name)
         self.element = "fire"
-        self.embers = embers
+        self.ac += 2  # AC 10 + 2 = 12
+        self.mana = 20  # Base mana +20
+        self.embers = 40  # Embers +40
 
-    def attack(self, other):
-        print(f"{self.name} casts fireball at {other.name}!")
+    def roll_hit_dice(self):
+        self.hp += random.randint(1, 6)  # 1d6 HP
+
+    def get_attack_modifier(self):
+        return (self.mana // 10) + (self.embers // 20)  # +1 per 10 mana, +1 per 20 embers
+
+    def calculate_damage(self, base_damage):
+        if self.mana >= 3:
+            self.mana -= 3
+            return base_damage + (self.embers // 10)  # +1 damage per 10 embers
+        else:
+            print(f"{self.name} has insufficient mana! Attack fails.")
+            return 0
+
+    # def attack(self, other):
+    #     print(f"{self.name} casts fireball at {other.name}!")
+
+    def battlecry(self):
+        print(f"{self.name} shouts: '\033[33mI will add your embers to my collection!\033[0m'")
 
     def __str__(self):
         parent_str = super().__str__()

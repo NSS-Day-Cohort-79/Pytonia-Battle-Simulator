@@ -1,10 +1,27 @@
+import random
 from ..character import Character
 
 
 class Rogue(Character):
-    def __init__(self, name, hp, ac, stealth):
-        super().__init__(name, hp, ac)
-        self.stealth = stealth
+    def __init__(self, name):
+        super().__init__(name)
+        self.ac += 3 # AC 10 + 3 = 13
+        self.stealth = 30 # Stealth +30
+
+    def roll_hit_dice(self):
+        self.hp += random.randint(1, 6)
+
+    def get_attack_modifier(self):
+        return self.stealth // 5  # +1 to hit per 5 stealth
+
+    def calculate_damage(self, base_damage):
+        if random.random() < 0.1:  # 10% crit chance
+            print(f"{self.name} lands a critical hit!")
+            return base_damage * 1.5
+        return base_damage
+
+    def battlecry(self):
+        print(f"{self.name} taunts: '\033[33mYou're too slow!\033[0m'")
 
     def __str__(self):
         return f"""Rogue {self.name} has {self.hp} HP, a {self.ac} AC & {self.stealth} stealth.
