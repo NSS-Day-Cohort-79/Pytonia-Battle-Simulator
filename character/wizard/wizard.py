@@ -7,9 +7,12 @@ class Wizard(Character):
     def __init__(self, name):
         super().__init__(name)
         self.mana = 30  # Base mana +30
+        # Add 1d4 fire scrolls on instantiation
+        scroll_count = random.randint(1, 4)
+        self.inventory.add_item("fire_scroll", scroll_count)
 
     def roll_hit_dice(self):
-        self.hp += random.randint(1, 4)  # +1d4 HP
+        self.max_hp += random.randint(1, 4)  # +1d4 HP
 
     def get_attack_modifier(self):
         return self.mana // 10  # +1 to hit per 10 mana

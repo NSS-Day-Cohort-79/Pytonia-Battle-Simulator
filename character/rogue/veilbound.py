@@ -9,7 +9,7 @@ class Veilbound(Rogue):
         self.shadow = 35  # Shadow +35
 
     def roll_hit_dice(self):
-        self.hp += random.randint(1, 6)  # 1d6 HP
+        self.max_hp += random.randint(1, 6)  # 1d6 HP
 
     def get_attack_modifier(self):
         return (self.stealth // 5) + (self.shadow // 10)  # +1 per 5 stealth, +1 per 10 shadow

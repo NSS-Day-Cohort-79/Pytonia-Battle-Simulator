@@ -8,7 +8,7 @@ class Warrior(Character):
         self.br = 30  # Battle Readiness +30
 
     def roll_hit_dice(self):
-        self.hp += random.randint(1, 12)  # +1d12 HP
+        self.max_hp += random.randint(1, 12)  # +1d12 HP
 
     def get_attack_modifier(self):
         return self.br // 10  # +1 to hit per 10 battle readiness

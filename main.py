@@ -28,6 +28,7 @@
 
 import random, time
 from character import Character, Rogue, Warrior, Wizard, Veilbound, Embermancer, Ironclad
+from utils import Inventory
 
 # 🛡️ Warriors
 thorne = Warrior("Thorne Stonesoul")
@@ -82,6 +83,15 @@ else:
 while all(combatant.is_alive() for combatant in combatants):
     time.sleep(1.5)
     print(f"\n--- Turn {turn} ---")
+
+# Decide when to use item based on conditions
+    if attacker.hp <= attacker.max_hp * 0.35 and attacker.inventory.items.get("health_potion", 0) > 0:
+        attacker.use_item("health_potion", attacker)
+    elif isinstance(attacker, Wizard) and attacker.mana < 15 and attacker.inventory.items.get("fire_scroll", 0) > 0:
+        attacker.use_item("fire_scroll", defender)
+    elif isinstance(attacker, Rogue) and attacker.stealth < 15 and attacker.inventory.items.get("weak_poison", 0) > 0:
+        attacker.use_item("weak_poison", defender)
+
 # perform the attack
     attacker.attack(defender)
 #   Is defender alive
@@ -102,6 +112,12 @@ while all(combatant.is_alive() for combatant in combatants):
     turn += 1
 
 print("=== Battle End ===")
+
+# print(f"{thorne.name}'s inventory: {thorne.inventory.get_inventory()}")
+# print(thorne)
+# print(kara)
+# print(silas)
+# print(nyx)
 
 
 

@@ -7,9 +7,12 @@ class Rogue(Character):
         super().__init__(name)
         self.ac += 3 # AC 10 + 3 = 13
         self.stealth = 30 # Stealth +30
+        # Add 1d4 weak poisons on instantiation
+        poison_count = random.randint(1, 4)
+        self.inventory.add_item("weak_poison", poison_count)
 
     def roll_hit_dice(self):
-        self.hp += random.randint(1, 6)
+        self.max_hp += random.randint(1, 6)
 
     def get_attack_modifier(self):
         return self.stealth // 5  # +1 to hit per 5 stealth

@@ -10,7 +10,7 @@ class Ironclad(Warrior):
         self.ferritin = 20  # Ferritin +20
 
     def roll_hit_dice(self):
-        self.hp += random.randint(1, 10)  # 1d10 HP
+        self.max_hp += random.randint(1, 10)  # 1d10 HP
 
     def get_attack_modifier(self):
         return (self.br // 10) + (self.ferritin // 15)  # +1 per 10 readiness, +1 per 15 ferritin

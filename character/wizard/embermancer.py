@@ -11,7 +11,7 @@ class Embermancer(Wizard):
         self.embers = 40  # Embers +40
 
     def roll_hit_dice(self):
-        self.hp += random.randint(1, 6)  # 1d6 HP
+        self.max_hp += random.randint(1, 6)  # 1d6 HP
 
     def get_attack_modifier(self):
         return (self.mana // 10) + (self.embers // 20)  # +1 per 10 mana, +1 per 20 embers
