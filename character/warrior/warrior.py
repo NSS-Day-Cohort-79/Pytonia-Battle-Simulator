@@ -1,9 +1,10 @@
 import random
 from ..character import Character
 
+
 class Warrior(Character):
-    def __init__(self, name):
-        super().__init__(name)
+    def __init__(self, name, inventory):
+        super().__init__(name, inventory)
         self.ac += 5  # AC 10 + 5 = 15
         self.br = 30  # Battle Readiness +30
 

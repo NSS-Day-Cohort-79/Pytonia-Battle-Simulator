@@ -1,0 +1,152 @@
+{
+  "Thorne Stonesoul": {
+    "wins": 1,
+    "defeats": 0,
+    "hits": 2,
+    "misses": 0,
+    "damage_dealt": 27,
+    "damage_taken": 6,
+    "turns_survived": 4,
+    "battles": 1
+  },
+  "Kara Orefist": {
+    "wins": 0,
+    "defeats": 1,
+    "hits": 1,
+    "misses": 3,
+    "damage_dealt": 27,
+    "damage_taken": 51,
+    "turns_survived": 9,
+    "battles": 1
+  },
+  "Silas Daggerfall": {
+    "wins": 0,
+    "defeats": 1,
+    "hits": 1,
+    "misses": 1,
+    "damage_dealt": 6,
+    "damage_taken": 28,
+    "turns_survived": 5,
+    "battles": 1
+  },
+  "Nyx Shadowstep": {
+    "wins": 0,
+    "defeats": 1,
+    "hits": 1,
+    "misses": 1,
+    "damage_dealt": 6,
+    "damage_taken": 27,
+    "turns_survived": 4,
+    "battles": 1
+  },
+  "Alaric Weaveweilder": {
+    "wins": 0,
+    "defeats": 1,
+    "hits": 2,
+    "misses": 10,
+    "damage_dealt": 24,
+    "damage_taken": 236,
+    "turns_survived": 24,
+    "battles": 1
+  },
+  "Seren Moonchant": {
+    "wins": 0,
+    "defeats": 1,
+    "hits": 1,
+    "misses": 4,
+    "damage_dealt": 20,
+    "damage_taken": 48,
+    "turns_survived": 10,
+    "battles": 1
+  },
+  "Tharn the Wall": {
+    "wins": 2,
+    "defeats": 1,
+    "hits": 21,
+    "misses": 16,
+    "damage_dealt": 696,
+    "damage_taken": 356,
+    "turns_survived": 74,
+    "battles": 3
+  },
+  "Brynjar Ironfist": {
+    "wins": 1,
+    "defeats": 0,
+    "hits": 7,
+    "misses": 2,
+    "damage_dealt": 124,
+    "damage_taken": 91,
+    "turns_survived": 17,
+    "battles": 1
+  },
+  "Kaela the Bronze": {
+    "wins": 0,
+    "defeats": 1,
+    "hits": 6,
+    "misses": 8,
+    "damage_dealt": 184,
+    "damage_taken": 273,
+    "turns_survived": 29,
+    "battles": 1
+  },
+  "Zareth the Cinderborn": {
+    "wins": 1,
+    "defeats": 0,
+    "hits": 5,
+    "misses": 10,
+    "damage_dealt": 273,
+    "damage_taken": 184,
+    "turns_survived": 29,
+    "battles": 1
+  },
+  "Miralyn Ashveil": {
+    "wins": 1,
+    "defeats": 1,
+    "hits": 6,
+    "misses": 16,
+    "damage_dealt": 252,
+    "damage_taken": 244,
+    "turns_survived": 45,
+    "battles": 2
+  },
+  "Fenric the Charred": {
+    "wins": 1,
+    "defeats": 1,
+    "hits": 8,
+    "misses": 11,
+    "damage_dealt": 273,
+    "damage_taken": 330,
+    "turns_survived": 37,
+    "battles": 2
+  },
+  "Kade Duskslicer": {
+    "wins": 1,
+    "defeats": 0,
+    "hits": 5,
+    "misses": 0,
+    "damage_dealt": 48,
+    "damage_taken": 20,
+    "turns_survived": 10,
+    "battles": 1
+  },
+  "Selene the Unseen": {
+    "wins": 2,
+    "defeats": 1,
+    "hits": 15,
+    "misses": 13,
+    "damage_dealt": 258,
+    "damage_taken": 324,
+    "turns_survived": 55,
+    "battles": 3
+  },
+  "Vax Nightwhisper": {
+    "wins": 0,
+    "defeats": 0,
+    "hits": 0,
+    "misses": 0,
+    "damage_dealt": 0,
+    "damage_taken": 0,
+    "turns_survived": 0,
+    "battles": 0
+  }
+}

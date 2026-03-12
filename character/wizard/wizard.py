@@ -1,11 +1,9 @@
-
 import random
 from ..character import Character
 
-
 class Wizard(Character):
-    def __init__(self, name):
-        super().__init__(name)
+    def __init__(self, name, inventory):
+        super().__init__(name, inventory)
         self.mana = 30  # Base mana +30
         # Add 1d4 fire scrolls on instantiation
         scroll_count = random.randint(1, 4)
@@ -22,7 +20,7 @@ class Wizard(Character):
             self.mana -= 3
             return base_damage + (self.mana // 15)  # +1 damage per 15 mana
         else:
-            print(f"{self.name} has insufficient mana! Attack fails.")
+            print(f"\033[95m{self.name} has insufficient mana! Attack fails.\033[0m]")
             return 0
 
     def battlecry(self):

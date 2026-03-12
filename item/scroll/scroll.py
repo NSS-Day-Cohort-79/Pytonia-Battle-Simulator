@@ -5,4 +5,4 @@ class Scroll(Item):
         super().__init__(name)
 
     def can_use(self, character):
-        return hasattr(character, "mana")  # Only usable by Mages
+        return hasattr(character, "mana")  # Only usable by Wizards
